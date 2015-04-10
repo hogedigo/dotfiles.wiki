@@ -4,6 +4,8 @@
 - [godef](http://godoc.org/code.google.com/p/rog-go/exp/cmd/godef)
 - [goimports](https://github.com/bradfitz/goimports)
 
+## copy [.vimrc](https://github.com/hogedigo/dotfiles/blob/master/.vimrc)
+
 ## install Vundle for vim
 - https://github.com/gmarik/Vundle.vim
 - ```$vim +PluginInstall +qall```
